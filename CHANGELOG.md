@@ -11,6 +11,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/).
 ### Deprecated
 ### Removed
 ### Fixed
+- Normalize invalid characters in AsyncAPI schema component keys and update message payload references consistently, preserving payload schemas and CloudEvents types and rejecting component key collisions.
 ### Security
 
 ## [1.2.0] - 2026-11-02
