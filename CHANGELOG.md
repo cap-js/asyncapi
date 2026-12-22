@@ -11,6 +11,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/).
 ### Deprecated
 ### Removed
 ### Fixed
+- Normalize invalid characters in AsyncAPI message component keys and update channel message references consistently, preserving channel names and CloudEvents types and rejecting component key collisions.
 ### Security
 
 ## [1.2.0] - 2026-11-02
